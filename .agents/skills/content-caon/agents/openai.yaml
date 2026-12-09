@@ -1,0 +1,4 @@
+interface:
+  display_name: "content-C'Aon"
+  short_description: "วางคิวตัดต่อคลิปโค้ชอ้นสำหรับ CapCut"
+  default_prompt: "ใช้ $content-caon ประเมินคัทที่ทำไว้และจัดตาราง Text, Insert, zoom, motion และเสียงตามจังหวะพูดของโค้ชอ้น"
